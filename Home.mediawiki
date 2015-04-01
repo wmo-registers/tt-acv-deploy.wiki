@@ -13,4 +13,5 @@
 # register the new application at https://console.developers.google.com/project
 # create an oauth file on the host [[OAuth]] at:
 ## /opt/tt-acv/oauth.conf
-# 
+# deploy the new registry-core-tt-acv-{x} RPM
+## configure nginx to enable https and pass through to tomcat [[nginx]]
