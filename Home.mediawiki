@@ -7,12 +7,10 @@
 # build the java project, using:
 ## mvn clean package -Dmaven.test.skip=true
 # build the SOURCE tarball, containing the contents of rpm/SOURCES/registry-core-tt-acv-x
-## tar -cvhf rpm/SOURCES/registry-core-tt-acv-{x}.tar.gz rpm/SOURCES/registry-core-tt-acv-x
+## <code>tar -cvhf rpm/SOURCES/registry-core-tt-acv-{x}.tar.gz rpm/SOURCES/registry-core-tt-acv-x</code>
 # build the registry-core-tt-acv rpm
-## rpmbuild -bb rpm/SPECS/registry-core-tt-acv-{x}.x86_64.spec
+## <code>rpmbuild -bb rpm/SPECS/registry-core-tt-acv-{x}.x86_64.spec</code>
 # register the new application at https://console.developers.google.com/project
-# create a file on the host at:
+# create an oauth file on the host (OAuTH) at:
 ## /opt/tt-acv/oauth.conf
-ldregistry.client-id  = {1}
-ldregistry.client-secret = {1}
-ldregistry.usehttps = true
+# 
