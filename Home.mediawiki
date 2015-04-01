@@ -1,0 +1,18 @@
+= Welcome to the tt-acv-deploy wiki! =
+
+== Deployment process ==
+
+# obtain a linux host linked to a domain 
+# obtain a certificate for secure connections to this domain
+# build the java project, using:
+## mvn clean package -Dmaven.test.skip=true
+# build the SOURCE tarball, containing the contents of rpm/SOURCES/registry-core-tt-acv-x
+## tar -cvhf rpm/SOURCES/registry-core-tt-acv-{x}.tar.gz rpm/SOURCES/registry-core-tt-acv-x
+# build the registry-core-tt-acv rpm
+## rpmbuild -bb rpm/SPECS/registry-core-tt-acv-{x}.x86_64.spec
+# register the new application at https://console.developers.google.com/project
+# create a file on the host at:
+## /opt/tt-acv/oauth.conf
+ldregistry.client-id  = {1}
+ldregistry.client-secret = {1}
+ldregistry.usehttps = true
