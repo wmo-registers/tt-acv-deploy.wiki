@@ -11,6 +11,6 @@
 # build the registry-core-tt-acv rpm
 ## <code>rpmbuild -bb rpm/SPECS/registry-core-tt-acv-{x}.x86_64.spec</code>
 # register the new application at https://console.developers.google.com/project
-# create an oauth file on the host (OAuTH) at:
+# create an oauth file on the host [[OAuth]] at:
 ## /opt/tt-acv/oauth.conf
 # 
